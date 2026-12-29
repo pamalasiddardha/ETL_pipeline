@@ -1,0 +1,8 @@
+id,name,department,salary
+101,Ravi,IT,45000
+102,Priya,HR,55000
+103,Kiran,IT,
+104,Anjali,,65000
+105,Meena,Finance,40000
+106,Vikram,HR,invalid
+107,Divya,IT,35000
